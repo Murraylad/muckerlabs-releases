@@ -13,6 +13,6 @@ Installers for the **MuckerLabs** desktop app. It keeps the Space Engineers scri
 
 You need a MuckerLabs tester account (Discord) to use it. Once installed, it updates itself.
 
-**First run warnings:** the app isn't code-signed yet, so Windows may show "Windows protected your PC" (click **More info → Run anyway**). On macOS, right-click the app and choose **Open** the first time.
+**First run warnings:** the app isn't code-signed yet, so Windows may show "Windows protected your PC" (click **More info → Run anyway**). On macOS, open it once, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
 There's no source code here, only release files. By MurrayMucker.
